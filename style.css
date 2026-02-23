@@ -1,0 +1,137 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg,#0f0f0f,#1c1c1c);
+    color: #ffffff !important;
+}
+
+h1, h2, h3, h4, h5, h6,
+p, span, a, li, label, th, td {
+    color: #ffffff !important;
+}
+
+.navbar {
+    background: rgba(0,0,0,0.95) !important;
+    backdrop-filter: blur(8px);
+}
+
+.navbar-brand {
+    font-weight: bold;
+    letter-spacing: 3px;
+    color: #ffffff !important;
+}
+
+.nav-link {
+    color: #ffffff !important;
+}
+
+.nav-link:hover {
+    color: #cccccc !important;
+}
+
+.hero {
+    height: 95vh;
+    background: linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.6)),
+    url('https://images.unsplash.com/photo-1542291026-7eec264c27ff') center/cover;
+    display: flex;
+    align-items: center;
+}
+
+.btn-premium {
+    background: linear-gradient(45deg,#ffffff,#cccccc);
+    color: #000000 !important;
+    font-weight: bold;
+    border: none;
+}
+
+.btn-premium:hover {
+    opacity: 0.8;
+}
+
+.card {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.15);
+    transition: 0.4s;
+}
+
+.card h5, 
+.card h6, 
+.card p {
+    color: #ffffff !important;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+}
+
+table {
+    color: #ffffff !important;
+}
+
+.table th,
+.table td {
+    color: #ffffff !important;
+}
+
+.form-control {
+    background-color: #1a1a1a;
+    border: 1px solid #444;
+    color: #ffffff !important;
+}
+
+.form-control::placeholder {
+    color: #aaaaaa;
+}
+
+.form-control:focus {
+    background-color: #1a1a1a;
+    color: #ffffff;
+    border-color: #888;
+    box-shadow: none;
+}
+
+footer {
+    background: #000000;
+    padding: 25px;
+    margin-top: 50px;
+    color: #ffffff !important;
+}
+
+.product-img {
+    height: 230px;
+    object-fit: cover;
+}
+
+.cart-item {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.cart-item:hover {
+    background: rgba(255,255,255,0.08);
+}
+
+.cart-img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.summary-box {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 15px;
+}
+
+.remove-link {
+    color: #ff4d4d;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.remove-link:hover {
+    text-decoration: underline;
+}
